@@ -1,0 +1,241 @@
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 12,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+]
+
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 20,
+        "fields": {
+            "year": 2016,
+            "display_year": "July 2025 Class 7",
+            "summary": "<b>Class 7</b> is the first regularly-scheduled election after the fall-out of <b><i>Democracygate</i></b> and the subsequent <b><i>Great Egg Compromise.</i></b> Some irk for change, others advocate for status quo. \n<br>\n<br>\nAlong with this election, there's another one for One-Comms old seat, and Class 2 has not let Spinners down with the amount of chaos that it routinely courts up.\n<br>\n<br>\nAppointed incumbent <i>teammomofan</i> looks to defend his seat against two challengers; <i>PickleArtGeek</i> and <i>QuantaviousTheWise</i>, both more fluid on governance and lenient on the LARP aspect than him.\n<br>\n<br>\n<i>TheSpinRoom stands at a crossroads. Whoever wins will shape TSR for months to come, both Classes included. Do you have what it takes to become a moderator?</i>\n",
+            "image_url": "https://static.wikitide.net/thespinroomwiki/5/5d/PAG_loses_lmao.png",
+            "winning_electoral_vote_number": 270,
+            "advisor_url": "123",
+            "recommended_reading": "<ul>\n<li><a href=https://www.chicagotribune.com/opinion/editorials/ct-edit-chicago-tribune-biden-endorsement-20200925-lnyxsb5qvrftnjjmj3rnzj33jy-story.html>Our Case For Joe Biden</a></li>\n<li><a href=https://nationalinterest.org/feature/case-trump-166808>The Case For Trump</a></li>\n<li><a href=https://www.npr.org/2020/11/18/935730100/how-biden-won-ramping-up-the-base-and-expanding-margins-in-the-suburbs>How Biden Won: Ramping Up The Base And Expanding Margins In The Suburbs</a></li>\n<li><a href=https://www.prospectmagazine.co.uk/politics/donald-trump-joe-biden-us-election-almost-win-votes-concede>Why Did Trump Almost Win?</a></li>\n<li><a href=https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election>No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election</a></li>\n</ul>",
+            "has_visits": 1,
+            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg"
+        }
+    }
+]
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 20,
+        "year": 2016,
+        "is_premium": 0,
+        "display_year": "July 2025 Class 7"
+    }
+]
+
+campaignTrail_temp.credits = "u/One-Community-3753 and u/PickleArtGeek"
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 201,
+        "fields": {
+            "first_name": "",
+            "last_name": "Teammomofan",
+            "election": 20,
+            "party": "Unaffiliated ",
+            "state": "Group 6 or 7",
+            "priority": 1,
+            "description": "The last few months have been very eventful for you. You went from pollster to candidate to moderator in a matter of weeks, and survived a coup, being one of the removed moderators during the <b><i>happenings of 15th May. </b></i>\n<br>\n<br>\nNow, you must defend your seat against two challengers. It will not be easy, but you have ammunition. You have survived 5/15, revealed One-Comm's attempt to end democracy, and revealed a loophole which would bar mods from making laws. On the contrary, the reformists are becoming stronger each day. <i> Do you have what it takes to win re-election?</i>\n",
+            "color_hex": "#ed6f6f",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://cdn.discordapp.com/attachments/1453861349926109330/1454189473515704443/usg48964dl9g1.png?ex=69502efc&is=694edd7c&hm=473dcebcebb6a6d2a7dd968042c965788bfa8ec41b1076830798010e4e779962&",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 200,
+        "fields": {
+            "first_name": "",
+            "last_name": "PickleArtGeek",
+            "election": 20,
+            "party": "Unaffiliated",
+            "state": "Group 6",
+            "priority": 1,
+            "description": "You are a largely unknown figure in the field of TSR. The most important credential of yours are that you were one of the people who fought back against DefinitelyCanadian3 during the happenings of 15th May, but not much else. This prensents itself as a double-edged sword. On one hand, you have all the room to make a sqeaky clean name for yourself. On the other hand, you have nowhere near the name recognition of your opponents, especially incumbent teammomofan. <br><be>\n It will be an uphill battle, but you are determined to win at all costs. <i> Do you have what it takes to unseat the incumbent?</i>\n",
+            "color_hex": "#289484",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://cdn.discordapp.com/attachments/1453861349926109330/1454189939880235163/bg8tslx4bl9g1.jpg?ex=69502f6b&is=694eddeb&hm=8549eaaa34b0f62a3da5a5c15311d30feff44bbaa9677435c2a52011375a06d9&",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": "<p>This is a running mate description it only shows for running mates</p>",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 202,
+        "fields": {
+            "first_name": "",
+            "last_name": "QuantaviousTheWise",
+            "election": 20,
+            "party": "Unaffiliated",
+            "state": "Group 2",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#a8137e",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 50000,
+        "fields": {
+            "first_name": "freaking",
+            "last_name": "placeholder",
+            "election": 20,
+            "party": "Turbo Team",
+            "state": "Idaho",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 203,
+        "fields": {
+            "first_name": "",
+            "last_name": "Write-Ins",
+            "election": 20,
+            "party": "Turbo Team",
+            "state": "Idaho",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#a6a6a6",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    }
+]
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 119969,
+        "fields": {
+            "candidate": 200,
+            "running_mate": 50000
+        }
+    }
+]
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 20,
+        "candidates": [
+            201,
+            200,
+            202,
+            203
+        ]
+    }
+]
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 20,
+        "candidates": [
+            201,
+            200,
+            202,
+            203
+        ]
+    }
+]
+
+jet_data = {
+    "headerColor": "#000000",
+    "windowColor": "#BFE6FF",
+    "containerColor": "#FFFFFF",
+    "innerWindowColor": "#E8FBFF",
+    "bannerImageUrl": "https://cdn.discordapp.com/attachments/1453861349926109330/1454089499205435422/UNITY_20251226_120204_0000.png?ex=694fd1e0&is=694e8060&hm=acc46c462006606f310892d533b1f646e3f24494c09907a6eee79774b0ecaf3e&",
+    "backgroundImageUrl": "https://coolbackgrounds.io/images/backgrounds/white/pure-white-background-85a2a7fd.jpg",
+    "endingTextColor": "#000000",
+    "customQuote": "Quantavious, 3/4 of this sub say it’s on the right track — why change?"
+}
+
+//#startcode
+
+
+corrr = '\n              <h2>THE CAMPAIGN TRAIL</h2><font id="wittyquote" size="4" color="white"><em>Quantavious, 3/4 of this sub say it’s on the right track — why change?</em></font>\n            ';
+
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#000000";
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#BFE6FF";
+
+document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+
+$("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+
+$(".container")[0].style.backgroundColor = "#FFFFFF";
+
+document.getElementById("header").src = "https://cdn.discordapp.com/attachments/1453861349926109330/1454089499205435422/UNITY_20251226_120204_0000.png?ex=694fd1e0&is=694e8060&hm=acc46c462006606f310892d533b1f646e3f24494c09907a6eee79774b0ecaf3e&";
+
+document.body.background = "https://coolbackgrounds.io/images/backgrounds/white/pure-white-background-85a2a7fd.jpg";
+
+document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#E8FBFF!important;}</style>";
+
+//#endcode
